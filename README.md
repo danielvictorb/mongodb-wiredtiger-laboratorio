@@ -1,5 +1,9 @@
 # MongoDB por dentro
-Laboratório da disciplina **GDCOC0098 · Big Data**, UFPB. Seis experimentos acompanham uma leitura de temperatura desde o documento BSON até o índice de uma série temporal.
+
+**Daniel Victor Carneiro Brandão da Costa**  
+Big Data (GDCOC0098) · UFPB · 2026.2
+
+Seis experimentos acompanham uma leitura de temperatura desde o documento BSON até o índice de uma série temporal.
 
 **[Ler o relatório em PDF](relatorio/relatorio.pdf)** · [Versão em Markdown](relatorio/relatorio.md)
 
