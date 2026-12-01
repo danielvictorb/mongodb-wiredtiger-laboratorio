@@ -1,0 +1,53 @@
+{
+  leituraImediata: {
+    hora: ISODate('2026-01-01T10:00:00.000Z'),
+    sensor: 'A320',
+    temp: 27.9,
+    _id: ObjectId('6b0f39fad9a9d0246fb1ddf4')
+  },
+  indicesLogicos: [
+    {
+      v: 2,
+      key: {
+        sensor: 1,
+        hora: 1
+      },
+      name: 'sensor_1_hora_1'
+    }
+  ],
+  indicesFisicos: [
+    {
+      v: 2,
+      key: {
+        meta: 1,
+        'control.min.hora': 1,
+        'control.max.hora': 1
+      },
+      name: 'sensor_1_hora_1'
+    }
+  ],
+  bucket: {
+    meta: 'A320',
+    control: {
+      version: 2,
+      min: {
+        hora: ISODate('2026-01-01T10:00:00.000Z'),
+        temp: 27.9,
+        _id: ObjectId('6b0f39fad9a9d0246fb1ddf4')
+      },
+      max: {
+        hora: ISODate('2026-01-01T10:00:00.000Z'),
+        temp: 27.9,
+        _id: ObjectId('6b0f39fad9a9d0246fb1ddf4')
+      },
+      count: 1
+    },
+    colunas: [
+      'hora',
+      'temp',
+      '_id'
+    ]
+  },
+  uri: 'statistics:table:collection-6-9439477911869077129'
+}
+true

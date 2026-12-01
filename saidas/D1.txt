@@ -1,0 +1,14 @@
+{
+  versao: '8.0.16',
+  engine: 'wiredTiger',
+  documento: {
+    _id: 1,
+    sensor: 'A320',
+    hora: ISODate('2026-01-01T10:00:00.000Z'),
+    temp: 27.9
+  },
+  bytesBSON: 59,
+  arquivoIdentificadoPor: 'statistics:table:collection-38-9349477133835736504',
+  pagina: 32768
+}
+true

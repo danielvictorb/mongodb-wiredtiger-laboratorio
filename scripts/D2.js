@@ -1,0 +1,11 @@
+const check=require('node:assert/strict');
+const lab = db.getSiblingDB("lab");
+lab.createCollection("durabilidade");
+check.equal(db.adminCommand({fsync:1}).ok,1);
+const bytes = () => Number(db.serverStatus().wiredTiger.log["log bytes written"]);
+const antes = bytes();
+const docs = Array.from({length:5000}, (_,i)=>({_id:i, marca:"confirmada", carga:"x".repeat(128)}));
+lab.durabilidade.insertMany(docs,{writeConcern:{w:"majority",j:true}});
+const depois = bytes();
+check.ok(depois > antes);
+printjson({bytesJournalAntes:antes, bytesJournalDepois:depois, delta:depois-antes, confirmadas:docs.length});

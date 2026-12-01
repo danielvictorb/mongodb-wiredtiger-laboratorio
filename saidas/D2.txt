@@ -1,0 +1,22 @@
+{
+  bytesJournalAntes: 104960,
+  bytesJournalDepois: 244608,
+  delta: 139648,
+  confirmadas: 5000
+}
+true
+Código de saída após SIGKILL: 137
+mongo-1  | {"t":{"$date":"2026-12-01T21:19:50.015+00:00"},"s":"W",  "c":"STORAGE",  "id":22271,   "ctx":"initandlisten","msg":"Detected unclean shutdown - Lock file is not empty","attr":{"lockFile":"/data/db/mongod.lock"}}
+mongo-1  | {"t":{"$date":"2026-12-01T21:19:50.200+00:00"},"s":"I",  "c":"WTRECOV",  "id":22430,   "ctx":"initandlisten","msg":"WiredTiger message","attr":{"message":{"ts_sec":1796159990,"ts_usec":199998,"thread":"1:0xffff8190d040","session_name":"txn-recover","category":"WT_VERB_RECOVERY_PROGRESS","log_id":1000000,"category_id":34,"verbose_level":"DEBUG_1","verbose_level_id":1,"msg":"Recovering log 1 through 2"}}}
+mongo-1  | {"t":{"$date":"2026-12-01T21:19:50.313+00:00"},"s":"I",  "c":"WTRECOV",  "id":22430,   "ctx":"initandlisten","msg":"WiredTiger message","attr":{"message":{"ts_sec":1796159990,"ts_usec":313533,"thread":"1:0xffff8190d040","session_name":"txn-recover","category":"WT_VERB_RECOVERY_PROGRESS","log_id":1000000,"category_id":34,"verbose_level":"DEBUG_1","verbose_level_id":1,"msg":"Recovering log 2 through 2"}}}
+mongo-1  | {"t":{"$date":"2026-12-01T21:19:50.368+00:00"},"s":"I",  "c":"WTRECOV",  "id":22430,   "ctx":"initandlisten","msg":"WiredTiger message","attr":{"message":{"ts_sec":1796159990,"ts_usec":368065,"thread":"1:0xffff8190d040","session_name":"txn-recover","category":"WT_VERB_RECOVERY_PROGRESS","log_id":1000000,"category_id":34,"verbose_level":"DEBUG_1","verbose_level_id":1,"msg":"Recovering log 1 through 2"}}}
+mongo-1  | {"t":{"$date":"2026-12-01T21:19:50.406+00:00"},"s":"I",  "c":"WTRECOV",  "id":22430,   "ctx":"initandlisten","msg":"WiredTiger message","attr":{"message":{"ts_sec":1796159990,"ts_usec":406753,"thread":"1:0xffff8190d040","session_dhandle_name":"file:collection-2-9349477133835736504.wt","session_name":"txn-recover","category":"WT_VERB_RECOVERY_PROGRESS","log_id":1000000,"category_id":34,"verbose_level":"DEBUG_1","verbose_level_id":1,"msg":"Recovering log 2 through 2"}}}
+mongo-1  | {"t":{"$date":"2026-12-01T21:19:50.462+00:00"},"s":"I",  "c":"REPL",     "id":501401,  "ctx":"initandlisten","msg":"Incrementing the rollback ID after unclean shutdown"}
+mongo-1  | {"t":{"$date":"2026-12-01T21:19:50.476+00:00"},"s":"I",  "c":"STORAGE",  "id":7803703, "ctx":"initandlisten","msg":"Computed timestamp to truncate pre-images at after unclean shutdown","attr":{"truncateAtTimestamp":{"$timestamp":{"t":1796159988,"i":1}},"oldestOplogEntryTimestamp":{"$timestamp":{"t":1796159988,"i":1}}}}
+{
+  recuperados: 5000,
+  ultimo: {
+    _id: 4999,
+    marca: 'confirmada'
+  }
+}

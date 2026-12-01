@@ -1,0 +1,29 @@
+{
+  antes: {
+    espaco: {
+      bson: 404500,
+      colecao: 139264,
+      indices: 114688,
+      M: 0.6278170580964153
+    },
+    consulta: {
+      retorno: 50,
+      documentos: 10000,
+      chaves: 0
+    }
+  },
+  depois: {
+    espaco: {
+      bson: 404500,
+      colecao: 139264,
+      indices: 204800,
+      M: 0.8505908529048207
+    },
+    consulta: {
+      retorno: 50,
+      documentos: 50,
+      chaves: 50
+    }
+  }
+}
+true

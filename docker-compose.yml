@@ -1,0 +1,9 @@
+services:
+  mongo:
+    image: mongo:8.0.16
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all", "--wiredTigerCacheSizeGB", "0.25", "--setParameter", "minSnapshotHistoryWindowInSeconds=0"]
+    volumes:
+      - dados:/data/db
+      - ./scripts:/lab:ro
+volumes:
+  dados:

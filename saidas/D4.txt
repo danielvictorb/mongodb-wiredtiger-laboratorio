@@ -1,0 +1,20 @@
+{
+  cheio: {
+    documentos: 8000,
+    arquivo: 1921024,
+    bytesReutilizaveis: 0
+  },
+  aposExclusao: {
+    documentos: 500,
+    arquivo: 2068480,
+    bytesReutilizaveis: 1916928
+  }
+}
+{
+  aposCheckpoints: {
+    documentos: 500,
+    arquivo: 2068480,
+    bytesReutilizaveis: 1916928
+  }
+}
+true

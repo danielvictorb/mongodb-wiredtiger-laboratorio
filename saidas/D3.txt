@@ -1,0 +1,17 @@
+{
+  insercoesHistoricasNaColecao: 1
+}
+{
+  inicial: 27.9,
+  antesCommit: 27.9,
+  snapshotBAposCommit: 27.9,
+  novaLeitura: 28.4
+}
+{
+  segundoEscritor: {
+    codigo: 112,
+    nome: 'WriteConflict'
+  },
+  temperaturaFinal: 29.4
+}
+true
